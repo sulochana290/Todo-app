@@ -1,0 +1,37 @@
+li {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  margin: 10px 0;
+
+  list-style: none;
+
+}
+
+li span {
+
+  flex: 1;
+
+}
+
+li button {
+
+  padding: 5px 10px;
+
+  border: none;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+
+}
+
+li button:hover {
+
+  opacity: 0.8;
+
+}
